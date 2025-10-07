@@ -36,7 +36,7 @@ Return appropriate error for invalid input
 ## Guidelines
 
 * Focus on clarity, correctness and testability
-* Timebox: Aim for ~1-1.5 hours
+* Timebox: Aim for ~3 hours
 * You are allowed to use AI
 
 ## Getting Started

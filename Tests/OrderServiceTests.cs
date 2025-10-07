@@ -15,8 +15,9 @@ namespace DotNetTakeHomeInterview.Tests
 
     public class OrderServiceTests : IDisposable
     {
+
         private readonly OrderContext _context;
-        private readonly OrderService _orderService;
+        private readonly Mock<IOrderService> _mockOrderService;
 
         public OrderServiceTests()
         {
@@ -26,7 +27,7 @@ namespace DotNetTakeHomeInterview.Tests
                 .Options;
 
             _context = new OrderContext(options);
-            _orderService = new OrderService(_context);
+            _mockOrderService = new Mock<IOrderService>();
         }
 
         [Fact]
